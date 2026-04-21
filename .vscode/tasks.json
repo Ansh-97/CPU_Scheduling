@@ -1,0 +1,29 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build CPU Simulator",
+      "type": "shell",
+      "command": "g++",
+      "args": ["main.cpp", "-o", "cpu.exe"],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gcc"],
+      "detail": "Compile main.cpp with MinGW"
+    },
+    {
+      "label": "Run CPU Simulator",
+      "type": "shell",
+      "command": ".\\cpu.exe",
+      "group": "none",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "panel": "shared"
+      }
+    }
+  ]
+}
